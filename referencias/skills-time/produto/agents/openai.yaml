@@ -1,0 +1,4 @@
+interface:
+  display_name: "Produto — PM"
+  short_description: "Requisitos, prioridades e critérios de aceitação"
+  default_prompt: "Use $produto. Transforme esta necessidade em um escopo de produto priorizado, com critérios de aceitação e métricas."

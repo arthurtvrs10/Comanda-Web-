@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dev Frontend"
+  short_description: "Interfaces funcionais, responsivas e acessíveis"
+  default_prompt: "Use $frontend. Implemente a interface solicitada e verifique seus estados, integração, responsividade e acessibilidade."

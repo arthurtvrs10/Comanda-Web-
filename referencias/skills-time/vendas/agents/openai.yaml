@@ -1,0 +1,4 @@
+interface:
+  display_name: "Comercial / Vendas"
+  short_description: "Qualificação, demonstrações e propostas"
+  default_prompt: "Use $vendas. Prepare uma abordagem comercial para este produto, com qualificação, demonstração e proposta."

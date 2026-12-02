@@ -1,0 +1,4 @@
+interface:
+  display_name: "CTO — Liderança técnica"
+  short_description: "Arquitetura, decisões e coordenação técnica"
+  default_prompt: "Use $cto. Avalie este projeto, identifique os principais riscos técnicos e proponha um plano de evolução priorizado."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX/UI — Design de produto"
+  short_description: "Jornadas, interfaces e acessibilidade"
+  default_prompt: "Use $ux-ui. Analise a experiência deste produto e desenvolva os fluxos e telas necessários para a tarefa."

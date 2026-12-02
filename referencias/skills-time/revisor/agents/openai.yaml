@@ -1,0 +1,4 @@
+interface:
+  display_name: "Revisor de código"
+  short_description: "Revisão de mudanças e riscos de regressão"
+  default_prompt: "Use $revisor. Revise as alterações deste projeto e relate bugs ou riscos concretos com localização e cenário de impacto."

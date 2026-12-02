@@ -1,0 +1,4 @@
+interface:
+  display_name: "Customer Success / Suporte"
+  short_description: "Onboarding, atendimento e adoção do produto"
+  default_prompt: "Use $sucesso-cliente. Analise esta necessidade do cliente e prepare um atendimento ou plano de onboarding com próximos passos claros."

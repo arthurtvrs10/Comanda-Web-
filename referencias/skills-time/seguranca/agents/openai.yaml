@@ -1,0 +1,4 @@
+interface:
+  display_name: "Segurança — AppSec"
+  short_description: "Modelagem de ameaças e auditoria autorizada"
+  default_prompt: "Use $seguranca. Avalie a segurança deste projeto, priorize riscos demonstráveis e proponha correções verificáveis."

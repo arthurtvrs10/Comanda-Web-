@@ -1,0 +1,50 @@
+[
+  {
+    "texto": "branco",
+    "fundo": "petroleo",
+    "razao": 11.58,
+    "meta_4_5": true
+  },
+  {
+    "texto": "tinta",
+    "fundo": "laranja",
+    "razao": 6.21,
+    "meta_4_5": true
+  },
+  {
+    "texto": "tinta",
+    "fundo": "marfim",
+    "razao": 13.22,
+    "meta_4_5": true
+  },
+  {
+    "texto": "muted",
+    "fundo": "marfim",
+    "razao": 5.57,
+    "meta_4_5": true
+  },
+  {
+    "texto": "branco",
+    "fundo": "laranja",
+    "razao": 2.34,
+    "meta_4_5": false
+  },
+  {
+    "texto": "erro",
+    "fundo": "branco",
+    "razao": 6.57,
+    "meta_4_5": true
+  },
+  {
+    "texto": "sucesso",
+    "fundo": "branco",
+    "razao": 7.23,
+    "meta_4_5": true
+  },
+  {
+    "texto": "aviso",
+    "fundo": "branco",
+    "razao": 7.48,
+    "meta_4_5": true
+  }
+]

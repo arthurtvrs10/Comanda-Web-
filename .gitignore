@@ -1,0 +1,9 @@
+/target/
+/data/
+/tmp/
+/.tools/
+/.env
+*.log
+*.p12
+*.dump
+/.idea/

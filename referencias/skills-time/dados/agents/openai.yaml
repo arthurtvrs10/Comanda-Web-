@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dados / BI"
+  short_description: "Indicadores, análises e decisões com evidências"
+  default_prompt: "Use $dados. Analise os dados disponíveis para esta decisão, validando as métricas e explicitando limitações."

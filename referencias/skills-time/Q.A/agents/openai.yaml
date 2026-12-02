@@ -1,0 +1,3 @@
+interface:
+  display_name: "Q.A"
+  short_description: "Auditoria de QA com testes, evidências e release gate"

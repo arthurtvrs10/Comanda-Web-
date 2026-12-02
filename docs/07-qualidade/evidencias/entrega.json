@@ -1,0 +1,9 @@
+{
+  "artifact": "target/comanda-0.1.0.jar",
+  "sha256": "AD7B75433AC8D4248E5FB91BD01D970F318F25B638A18102C04B154228155967",
+  "tests": 20,
+  "failures": 0,
+  "browser": "passed",
+  "database": "H2; PostgreSQL não homologado",
+  "date": "2026-12-01"
+}

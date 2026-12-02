@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dev Full Stack"
+  short_description: "Funcionalidades completas do banco à interface"
+  default_prompt: "Use $fullstack. Implemente esta funcionalidade de ponta a ponta, incluindo dados, API, interface e validação."

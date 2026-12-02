@@ -1,0 +1,5 @@
+{
+  "flow": "pedido com exclusao e bebida > montar > pronto > Pix declarado > conferir ambos > entregue",
+  "result": "passed",
+  "pageErrors": []
+}

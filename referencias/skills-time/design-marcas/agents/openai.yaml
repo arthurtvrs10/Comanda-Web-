@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design de Marcas — Identidade e direção criativa"
+  short_description: "Identidade, logo, linguagem visual e guia de marca"
+  default_prompt: "Use $design-marcas para desenvolver a identidade desta marca, com conceito, aplicações e arquivos utilizáveis."

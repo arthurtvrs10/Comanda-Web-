@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevOps / SRE"
+  short_description: "Entrega, observabilidade e recuperação operacional"
+  default_prompt: "Use $devops. Avalie a entrega e operação deste projeto e implemente as melhorias autorizadas de confiabilidade."

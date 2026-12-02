@@ -1,0 +1,4 @@
+interface:
+  display_name: "CEO — Estratégia e direção do negócio"
+  short_description: "Direção, prioridades e decisões executivas"
+  default_prompt: "Use $ceo para avaliar este negócio e definir prioridades com metas, riscos e próximos passos."

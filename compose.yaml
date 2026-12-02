@@ -1,0 +1,19 @@
+services:
+  database:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: comanda
+      POSTGRES_USER: comanda
+      POSTGRES_PASSWORD: ${COMANDA_DB_PASSWORD:?Defina COMANDA_DB_PASSWORD}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - comanda_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U comanda -d comanda"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+volumes:
+  comanda_db:

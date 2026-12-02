@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conteúdo / Copywriter"
+  short_description: "Textos de marca, campanhas e comunicação"
+  default_prompt: "Use $conteudo. Crie o conteúdo solicitado com mensagem clara, voz da marca e uma chamada para ação adequada."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "CMO — Estratégia de marketing"
+  short_description: "Posicionamento, aquisição e experimentos"
+  default_prompt: "Use $cmo. Desenvolva uma estratégia de marketing para este produto, com prioridades, hipóteses e métricas."

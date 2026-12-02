@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dev Backend"
+  short_description: "APIs, regras de negócio e persistência"
+  default_prompt: "Use $backend. Implemente a alteração de backend solicitada, seguindo os padrões do projeto e validando o comportamento."
